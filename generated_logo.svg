@@ -1,0 +1,8 @@
+
+    <svg width="500" height="500" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="250" cy="200" r="150" fill="rgb(0, 0, 0)"/>
+      <text x="50%" y="450" font-size="40" text-anchor="middle" fill="rgb(0, 0, 0)">
+        mouni (lion)
+      </text>
+    </svg>
+    
